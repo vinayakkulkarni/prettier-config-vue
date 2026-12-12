@@ -4,6 +4,7 @@
   "version": "0.0.1",
   "sideEffects": false,
   "private": false,
+  "packageManager": "pnpm@12.29.0+sha512.deae9ae2928a517c74b622f46829a861265c024d8a26f0900d551a894f026951b8c3a8bfa09cccda152d354adae29fdea33667f67ad6b19c079450a5239a2871",
   "publishConfig": {
     "access": "public",
     "registry": "https://registry.npmjs.org"
@@ -13,6 +14,18 @@
   ],
   "main": "index.json",
   "license": "MIT",
+  "engines": {
+    "node": ">=26.15.0"
+  },
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": ">=26.15.0"
+    }
+  },
+  "devDependencies": {
+    "semantic-release": "^26.0.2"
+  },
   "author": {
     "name": "Vinayak Kulkarni",
     "url": "https://vinayakkulkarni.dev"
